@@ -1,5 +1,6 @@
+0. 해당 repository를 자신의 계정으로 fork하고, 그것을 clone해서 사용합니다. 절대 해당 repository를 직접 clone해서 사용하지 않습니다.
 1. 자신에게 할당된 Issue number를 확인합니다. ex) `#1`
-2. 해당 repository를 fork한 뒤, 발급된 Issue number를 기준으로 `develop` branch에서 `feature` 브랜치를 땁니다.
+2. 발급된 Issue number를 기준으로 `develop` branch에서 `feature` 브랜치를 땁니다.
 ```shell
 git checkout -b feature#1 develop
 ```
